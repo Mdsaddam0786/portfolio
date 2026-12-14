@@ -17,7 +17,7 @@ export const timeline: TimelineItem[] = [
     title: "Full Stack Developer",
     org: "Foxconn Hon Hai Technology",
     location: "Bengaluru",
-    period: "Jan 2024 – Aug 2026",
+    period: "Apr 2025 – Aug 2026",
     kind: "work",
     points: [
       "Designed and implemented a scalable event management system supporting 1000+ users with role-based access control.",
